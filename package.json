@@ -57,7 +57,7 @@
     "@ai-sdk/openai": "^4.0.99",
     "@ai-sdk/openai-compatible": "^3.0.75",
     "@aws-sdk/credential-providers": "^3.1057.0",
-    "@inquirer/prompts": "^8.5.1",
+    "@inquirer/prompts": "^9.0.0",
     "ai": "^7.0.148",
     "chalk": "^6.0.0",
     "commander": "^15.0.0",
