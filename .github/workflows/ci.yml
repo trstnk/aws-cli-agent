@@ -22,10 +22,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Test against the minimum supported Node (declared in package.json
-        # engines) and the current LTS. Adding more rarely catches more bugs
-        # and burns CI minutes.
-        node: ['20', '22']
+        # Minimum supported Node, declared in package.json engines.
+        # Node 22 is also the current LTS. Adding more rarely catches more
+        # bugs and burns CI minutes.
+        node: ['22']
 
     steps:
       - uses: actions/checkout@v7
