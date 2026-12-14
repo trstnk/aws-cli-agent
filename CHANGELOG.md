@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning follows [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- **Node.js 22.22.2 is now required.** Node 20 is no longer supported, because `@inquirer/prompts` 9 requires Node `^22.22.2 || ^24.15.0 || >=26`. CI runs on Node 22 only.
+
 ## [0.9.0] - 2026-11-18
 
 ### Added

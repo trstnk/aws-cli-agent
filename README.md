@@ -44,7 +44,7 @@ npm install -g aws-cli-agent
 Two binaries are installed: `aws-cli-agent` (full name) and `aca` (short alias). They're identical.
 
 Requirements:
-- Node.js ≥ 20
+- Node.js ≥ 22.22.2
 - AWS CLI v2 on `$PATH`
 - An API key for one supported provider (Anthropic / OpenAI / Google),
   **or** AWS credentials with Bedrock model access if you choose the Bedrock provider,
